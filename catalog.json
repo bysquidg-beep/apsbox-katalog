@@ -1,4 +1,28 @@
 {
   "schema": 1,
-  "apps": []
+  "apps": [
+    {
+      "id": "dream-city",
+      "name": "Dream City",
+      "kind": "Game",
+      "tag": "Game 3D",
+      "desc": "Games open world untuk tunanetra.",
+      "about": "Games open world untuk tunanetra.",
+      "developer": "Mellonvis Developer",
+      "package": "",
+      "versionName": "",
+      "versionCode": 0,
+      "apk": {
+        "url": "",
+        "size": 0,
+        "sha256": ""
+      },
+      "icon": "",
+      "banner": "",
+      "shots": [],
+      "info": [],
+      "updated": 1798207318,
+      "featured": true
+    }
+  ]
 }
